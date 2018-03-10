@@ -1,4 +1,4 @@
-Welcome to the ICP8 wiki!
+### ICP8
 
 Created an application using client server model from MEAN stack framework:
 
